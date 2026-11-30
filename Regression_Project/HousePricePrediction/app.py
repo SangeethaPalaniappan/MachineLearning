@@ -10,7 +10,7 @@ from urllib.parse import urlparse
 
 
 ROOT = Path(__file__).resolve().parent
-MODEL_PATH = ROOT / "backend" / "Housing_price_perdict.pkl"
+MODEL_PATH = ROOT / "Housing_price_perdict.pkl"
 FEATURES = (
     "Area_sqft",
     "bedrooms",
